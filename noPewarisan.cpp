@@ -1,7 +1,11 @@
 #include <iostream>
 using namespace std;
 
-
+class baseClass
+{
+public:
+    virtual void perkenalan()
+    {
         cout << "Hallo saya function dari base Class";
     }
 };
@@ -14,7 +18,7 @@ class baseClass1 {
     }
 };
 
-class derivedclass : public baseClass1
+
 {
 public:
     void perkenalan()
