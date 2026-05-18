@@ -11,15 +11,28 @@ orang(int pUmur) :
 }
 };
 
+class pekerja : virtual public orang {
+public:
+pekerja(int pUmur) :
+    orang(pUmur)
+{
+    cout << "pekerja dibuat\n" << endl;
+}
+};
 
+class pelajar : virtual public orang {
+public:
+pelajar(int pUmur) :
+    orang(pUmur)
+{
+    cout << "pelajar dibuat\n" << endl;
+}
+};
 
 class budi : public pekerja, public pelajar {
 public: 
 budi(int pUmur) :
-    orang(pUmur),
-    pekerja(pUmur),
-    pelajar(pUmur)
-{
+    
     cout << "budi dibuat\n" << endl;
 }
 };
