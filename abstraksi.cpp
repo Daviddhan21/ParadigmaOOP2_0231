@@ -8,13 +8,13 @@ private:
 public:
     // method untuk mengisi nilai
     // private member
-    
-    //menampilkan nilai
-    void display()
+    void setXY(string a, string b)
     {
-        cout << " y = " << x << endl;
-        cout << " x = " << y << endl;
+        x = a;
+        y = b;
     }
+    //menampilkan nilai
+    
 };
 
 int main()
